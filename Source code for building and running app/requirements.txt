@@ -1,0 +1,11 @@
+transformers
+torch
+pandas
+langchain
+chromadb
+openai
+python-dotenv
+gradio
+langchain-community
+scikit-learn
+tiktoken
